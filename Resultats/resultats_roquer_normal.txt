@@ -1,0 +1,23 @@
+N=10000000000
+Temps bucle: 38.938847
+Temps total: 38.938918
+elapsed: 38.94
+CPU: 99%
+
+N=20000000000
+Temps bucle: 77.860539
+Temps total: 77.860599
+elapsed: 1:17.86
+CPU: 99%
+
+N=40000000000
+Temps bucle: 155.685396
+Temps total: 155.685461
+elapsed: 2:35.68
+CPU: 99%
+
+N=60000000000
+Temps bucle: 233.538835
+Temps total: 233.538916
+elapsed: 3:53.54
+CPU: 99%
